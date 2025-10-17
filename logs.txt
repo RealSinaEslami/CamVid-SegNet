@@ -1,0 +1,260 @@
+Epoch[1/100] - Training Loss: 2.6654 - Training Acc: 0.2701 - Training MIoU: 0.0804
+Epoch[1/100] - Validation Loss: 2.2269 - Validation Acc: 0.3560 - Validation MIoU: 0.0708
+Weights Saved!
+
+Epoch[2/100] - Training Loss: 2.4183 - Training Acc: 0.3248 - Training MIoU: 0.0535
+Epoch[2/100] - Validation Loss: 2.3279 - Validation Acc: 0.3371 - Validation MIoU: 0.0249
+Epoch[3/100] - Training Loss: 2.3247 - Training Acc: 0.3401 - Training MIoU: 0.0068
+Epoch[3/100] - Validation Loss: 1.8909 - Validation Acc: 0.4929 - Validation MIoU: 0.0861
+Weights Saved!
+
+Epoch[4/100] - Training Loss: 2.1818 - Training Acc: 0.3704 - Training MIoU: 0.1399
+Epoch[4/100] - Validation Loss: 2.0393 - Validation Acc: 0.4367 - Validation MIoU: 0.0486
+Epoch[5/100] - Training Loss: 2.1893 - Training Acc: 0.3718 - Training MIoU: 0.0918
+Epoch[5/100] - Validation Loss: 1.9756 - Validation Acc: 0.4285 - Validation MIoU: 0.0741
+Epoch[6/100] - Training Loss: 2.1933 - Training Acc: 0.3652 - Training MIoU: 0.0369
+Epoch[6/100] - Validation Loss: 1.8595 - Validation Acc: 0.4807 - Validation MIoU: 0.0554
+Epoch[7/100] - Training Loss: 2.1805 - Training Acc: 0.3702 - Training MIoU: 0.0546
+Epoch[7/100] - Validation Loss: 1.6509 - Validation Acc: 0.5078 - Validation MIoU: 0.0854
+Weights Saved!
+
+Epoch[8/100] - Training Loss: 2.1584 - Training Acc: 0.3743 - Training MIoU: 0.0626
+Epoch[8/100] - Validation Loss: 1.5397 - Validation Acc: 0.5731 - Validation MIoU: 0.0902
+Weights Saved!
+
+Epoch[9/100] - Training Loss: 2.1459 - Training Acc: 0.3732 - Training MIoU: 0.0767
+Epoch[9/100] - Validation Loss: 1.7542 - Validation Acc: 0.4275 - Validation MIoU: 0.0543
+Epoch[10/100] - Training Loss: 2.1404 - Training Acc: 0.3700 - Training MIoU: 0.1160
+Epoch[10/100] - Validation Loss: 1.4372 - Validation Acc: 0.5883 - Validation MIoU: 0.0918
+Weights Saved!
+
+Epoch[11/100] - Training Loss: 2.1131 - Training Acc: 0.3819 - Training MIoU: 0.1234
+Epoch[11/100] - Validation Loss: 1.8005 - Validation Acc: 0.5071 - Validation MIoU: 0.0801
+Epoch[12/100] - Training Loss: 2.1256 - Training Acc: 0.3844 - Training MIoU: 0.0030
+Epoch[12/100] - Validation Loss: 1.7418 - Validation Acc: 0.5284 - Validation MIoU: 0.0921
+Epoch[13/100] - Training Loss: 2.1275 - Training Acc: 0.3748 - Training MIoU: 0.0556
+Epoch[13/100] - Validation Loss: 1.5079 - Validation Acc: 0.6011 - Validation MIoU: 0.0977
+Epoch[14/100] - Training Loss: 2.1063 - Training Acc: 0.3863 - Training MIoU: 0.0440
+Epoch[14/100] - Validation Loss: 1.4490 - Validation Acc: 0.6165 - Validation MIoU: 0.1143
+Epoch[15/100] - Training Loss: 2.0889 - Training Acc: 0.3875 - Training MIoU: 0.0788
+Epoch[15/100] - Validation Loss: 1.3652 - Validation Acc: 0.6469 - Validation MIoU: 0.1062
+Weights Saved!
+
+Epoch[16/100] - Training Loss: 2.0428 - Training Acc: 0.4000 - Training MIoU: 0.0432
+Epoch[16/100] - Validation Loss: 1.4309 - Validation Acc: 0.6276 - Validation MIoU: 0.1054
+Epoch[17/100] - Training Loss: 2.0278 - Training Acc: 0.4028 - Training MIoU: 0.0915
+Epoch[17/100] - Validation Loss: 1.3559 - Validation Acc: 0.6325 - Validation MIoU: 0.1118
+Epoch[18/100] - Training Loss: 2.0064 - Training Acc: 0.4085 - Training MIoU: 0.0951
+Epoch[18/100] - Validation Loss: 1.3329 - Validation Acc: 0.6620 - Validation MIoU: 0.1173
+Weights Saved!
+
+Epoch[19/100] - Training Loss: 1.9820 - Training Acc: 0.4211 - Training MIoU: 0.0721
+Epoch[19/100] - Validation Loss: 1.4055 - Validation Acc: 0.6062 - Validation MIoU: 0.1267
+Epoch[20/100] - Training Loss: 2.0426 - Training Acc: 0.3947 - Training MIoU: 0.0600
+Epoch[20/100] - Validation Loss: 1.2630 - Validation Acc: 0.6815 - Validation MIoU: 0.1256
+Weights Saved!
+
+Epoch[21/100] - Training Loss: 2.1149 - Training Acc: 0.3708 - Training MIoU: 0.0111
+Epoch[21/100] - Validation Loss: 1.2663 - Validation Acc: 0.6812 - Validation MIoU: 0.1141
+Epoch[22/100] - Training Loss: 2.0473 - Training Acc: 0.3884 - Training MIoU: 0.1273
+Epoch[22/100] - Validation Loss: 1.2717 - Validation Acc: 0.6549 - Validation MIoU: 0.1210
+Epoch[23/100] - Training Loss: 2.0132 - Training Acc: 0.4016 - Training MIoU: 0.0702
+Epoch[23/100] - Validation Loss: 1.2274 - Validation Acc: 0.6919 - Validation MIoU: 0.1268
+Weights Saved!
+
+Epoch[24/100] - Training Loss: 2.0173 - Training Acc: 0.4030 - Training MIoU: 0.0998
+Epoch[24/100] - Validation Loss: 1.1694 - Validation Acc: 0.7030 - Validation MIoU: 0.1252
+Weights Saved!
+
+Epoch[25/100] - Training Loss: 1.9881 - Training Acc: 0.3998 - Training MIoU: 0.1554
+Epoch[25/100] - Validation Loss: 1.1658 - Validation Acc: 0.7148 - Validation MIoU: 0.1284
+Weights Saved!
+
+Epoch[26/100] - Training Loss: 1.9606 - Training Acc: 0.4135 - Training MIoU: 0.0598
+Epoch[26/100] - Validation Loss: 1.2270 - Validation Acc: 0.6978 - Validation MIoU: 0.1258
+Epoch[27/100] - Training Loss: 1.9436 - Training Acc: 0.4143 - Training MIoU: 0.0831
+Epoch[27/100] - Validation Loss: 1.1563 - Validation Acc: 0.7091 - Validation MIoU: 0.1202
+Epoch[28/100] - Training Loss: 1.9582 - Training Acc: 0.4195 - Training MIoU: 0.0144
+Epoch[28/100] - Validation Loss: 1.2559 - Validation Acc: 0.6865 - Validation MIoU: 0.1139
+Epoch[29/100] - Training Loss: 1.9656 - Training Acc: 0.4104 - Training MIoU: 0.0445
+Epoch[29/100] - Validation Loss: 1.2315 - Validation Acc: 0.6951 - Validation MIoU: 0.1262
+Epoch[30/100] - Training Loss: 1.9561 - Training Acc: 0.4088 - Training MIoU: 0.0465
+Epoch[30/100] - Validation Loss: 1.0721 - Validation Acc: 0.7289 - Validation MIoU: 0.1321
+Weights Saved!
+
+Epoch[31/100] - Training Loss: 1.9456 - Training Acc: 0.4064 - Training MIoU: 0.0811
+Epoch[31/100] - Validation Loss: 1.2308 - Validation Acc: 0.6879 - Validation MIoU: 0.1399
+Epoch[32/100] - Training Loss: 1.9559 - Training Acc: 0.4187 - Training MIoU: 0.0487
+Epoch[32/100] - Validation Loss: 1.4238 - Validation Acc: 0.5886 - Validation MIoU: 0.0807
+Epoch[33/100] - Training Loss: 1.9442 - Training Acc: 0.4189 - Training MIoU: 0.0883
+Epoch[33/100] - Validation Loss: 1.1087 - Validation Acc: 0.7291 - Validation MIoU: 0.1269
+Epoch[34/100] - Training Loss: 1.9132 - Training Acc: 0.4231 - Training MIoU: 0.1312
+Epoch[34/100] - Validation Loss: 1.0680 - Validation Acc: 0.7328 - Validation MIoU: 0.1353
+Weights Saved!
+
+Epoch[35/100] - Training Loss: 1.8903 - Training Acc: 0.4261 - Training MIoU: 0.1072
+Epoch[35/100] - Validation Loss: 0.9974 - Validation Acc: 0.7538 - Validation MIoU: 0.1324
+Weights Saved!
+
+Epoch[36/100] - Training Loss: 1.9682 - Training Acc: 0.4021 - Training MIoU: 0.0798
+Epoch[36/100] - Validation Loss: 1.0003 - Validation Acc: 0.7551 - Validation MIoU: 0.1427
+Epoch[37/100] - Training Loss: 1.8178 - Training Acc: 0.4505 - Training MIoU: 0.0573
+Epoch[37/100] - Validation Loss: 1.0853 - Validation Acc: 0.7309 - Validation MIoU: 0.1416
+Epoch[38/100] - Training Loss: 1.8839 - Training Acc: 0.4290 - Training MIoU: 0.0502
+Epoch[38/100] - Validation Loss: 0.9750 - Validation Acc: 0.7676 - Validation MIoU: 0.1391
+Weights Saved!
+
+Epoch[39/100] - Training Loss: 1.8518 - Training Acc: 0.4324 - Training MIoU: 0.1759
+Epoch[39/100] - Validation Loss: 1.0375 - Validation Acc: 0.7444 - Validation MIoU: 0.1362
+Epoch[40/100] - Training Loss: 1.8005 - Training Acc: 0.4569 - Training MIoU: 0.1076
+Epoch[40/100] - Validation Loss: 1.0879 - Validation Acc: 0.7453 - Validation MIoU: 0.1393
+Epoch[41/100] - Training Loss: 1.8357 - Training Acc: 0.4389 - Training MIoU: 0.1330
+Epoch[41/100] - Validation Loss: 1.0171 - Validation Acc: 0.7560 - Validation MIoU: 0.1370
+Epoch[42/100] - Training Loss: 1.9081 - Training Acc: 0.4233 - Training MIoU: 0.0392
+Epoch[42/100] - Validation Loss: 1.0444 - Validation Acc: 0.7494 - Validation MIoU: 0.1416
+Epoch[43/100] - Training Loss: 1.8263 - Training Acc: 0.4315 - Training MIoU: 0.1667
+Epoch[43/100] - Validation Loss: 0.9340 - Validation Acc: 0.7748 - Validation MIoU: 0.1438
+Weights Saved!
+
+Epoch[44/100] - Training Loss: 1.7949 - Training Acc: 0.4393 - Training MIoU: 0.1013
+Epoch[44/100] - Validation Loss: 0.9460 - Validation Acc: 0.7709 - Validation MIoU: 0.1441
+Epoch[45/100] - Training Loss: 1.8276 - Training Acc: 0.4398 - Training MIoU: 0.0604
+Epoch[45/100] - Validation Loss: 0.9054 - Validation Acc: 0.7810 - Validation MIoU: 0.1433
+Weights Saved!
+
+Epoch[46/100] - Training Loss: 1.8152 - Training Acc: 0.4386 - Training MIoU: 0.0991
+Epoch[46/100] - Validation Loss: 0.9669 - Validation Acc: 0.7586 - Validation MIoU: 0.1425
+Epoch[47/100] - Training Loss: 1.8325 - Training Acc: 0.4282 - Training MIoU: 0.1433
+Epoch[47/100] - Validation Loss: 0.9142 - Validation Acc: 0.7747 - Validation MIoU: 0.1479
+Epoch[48/100] - Training Loss: 1.8284 - Training Acc: 0.4328 - Training MIoU: 0.1226
+Epoch[48/100] - Validation Loss: 0.9208 - Validation Acc: 0.7812 - Validation MIoU: 0.1405
+Epoch[49/100] - Training Loss: 1.8134 - Training Acc: 0.4346 - Training MIoU: 0.0997
+Epoch[49/100] - Validation Loss: 0.8897 - Validation Acc: 0.7743 - Validation MIoU: 0.1428
+Epoch[50/100] - Training Loss: 1.8173 - Training Acc: 0.4350 - Training MIoU: 0.1181
+Epoch[50/100] - Validation Loss: 0.8755 - Validation Acc: 0.7823 - Validation MIoU: 0.1472
+Weights Saved!
+
+Epoch[51/100] - Training Loss: 1.7966 - Training Acc: 0.4408 - Training MIoU: 0.1388
+Epoch[51/100] - Validation Loss: 0.9260 - Validation Acc: 0.7731 - Validation MIoU: 0.1405
+Epoch[52/100] - Training Loss: 1.8178 - Training Acc: 0.4329 - Training MIoU: 0.2027
+Epoch[52/100] - Validation Loss: 0.8497 - Validation Acc: 0.7877 - Validation MIoU: 0.1368
+Weights Saved!
+
+Epoch[53/100] - Training Loss: 1.7844 - Training Acc: 0.4429 - Training MIoU: 0.1540
+Epoch[53/100] - Validation Loss: 0.8534 - Validation Acc: 0.7893 - Validation MIoU: 0.1377
+Epoch[54/100] - Training Loss: 1.7725 - Training Acc: 0.4468 - Training MIoU: 0.0443
+Epoch[54/100] - Validation Loss: 0.8570 - Validation Acc: 0.7869 - Validation MIoU: 0.1470
+Epoch[55/100] - Training Loss: 1.8208 - Training Acc: 0.4394 - Training MIoU: 0.0088
+Epoch[55/100] - Validation Loss: 0.8876 - Validation Acc: 0.7740 - Validation MIoU: 0.1442
+Epoch[56/100] - Training Loss: 1.8009 - Training Acc: 0.4450 - Training MIoU: 0.0638
+Epoch[56/100] - Validation Loss: 0.8593 - Validation Acc: 0.7844 - Validation MIoU: 0.1439
+Epoch[57/100] - Training Loss: 1.7953 - Training Acc: 0.4444 - Training MIoU: 0.0429
+Epoch[57/100] - Validation Loss: 0.8391 - Validation Acc: 0.7957 - Validation MIoU: 0.1503
+Weights Saved!
+
+Epoch[58/100] - Training Loss: 1.7993 - Training Acc: 0.4323 - Training MIoU: 0.1704
+Epoch[58/100] - Validation Loss: 0.8495 - Validation Acc: 0.7920 - Validation MIoU: 0.1405
+Epoch[59/100] - Training Loss: 1.7856 - Training Acc: 0.4363 - Training MIoU: 0.1427
+Epoch[59/100] - Validation Loss: 0.8213 - Validation Acc: 0.7964 - Validation MIoU: 0.1471
+Weights Saved!
+
+Epoch[60/100] - Training Loss: 1.7742 - Training Acc: 0.4391 - Training MIoU: 0.1010
+Epoch[60/100] - Validation Loss: 0.8308 - Validation Acc: 0.7936 - Validation MIoU: 0.1503
+Epoch[61/100] - Training Loss: 1.7884 - Training Acc: 0.4416 - Training MIoU: 0.0476
+Epoch[61/100] - Validation Loss: 0.8216 - Validation Acc: 0.7995 - Validation MIoU: 0.1545
+Epoch[62/100] - Training Loss: 1.7493 - Training Acc: 0.4502 - Training MIoU: 0.1558
+Epoch[62/100] - Validation Loss: 0.8452 - Validation Acc: 0.7930 - Validation MIoU: 0.1492
+Epoch[63/100] - Training Loss: 1.7296 - Training Acc: 0.4598 - Training MIoU: 0.0658
+Epoch[63/100] - Validation Loss: 0.8060 - Validation Acc: 0.7992 - Validation MIoU: 0.1520
+Weights Saved!
+
+Epoch[64/100] - Training Loss: 1.7427 - Training Acc: 0.4496 - Training MIoU: 0.1481
+Epoch[64/100] - Validation Loss: 0.8203 - Validation Acc: 0.7977 - Validation MIoU: 0.1503
+Epoch[65/100] - Training Loss: 1.7942 - Training Acc: 0.4362 - Training MIoU: 0.1000
+Epoch[65/100] - Validation Loss: 0.8083 - Validation Acc: 0.8018 - Validation MIoU: 0.1503
+Epoch[66/100] - Training Loss: 1.7556 - Training Acc: 0.4404 - Training MIoU: 0.2023
+Epoch[66/100] - Validation Loss: 0.8118 - Validation Acc: 0.7998 - Validation MIoU: 0.1602
+Epoch[67/100] - Training Loss: 1.7834 - Training Acc: 0.4281 - Training MIoU: 0.1844
+Epoch[67/100] - Validation Loss: 0.7926 - Validation Acc: 0.8030 - Validation MIoU: 0.1519
+Weights Saved!
+
+Epoch[68/100] - Training Loss: 1.7182 - Training Acc: 0.4532 - Training MIoU: 0.1541
+Epoch[68/100] - Validation Loss: 0.7885 - Validation Acc: 0.8031 - Validation MIoU: 0.1580
+Weights Saved!
+
+Epoch[69/100] - Training Loss: 1.7418 - Training Acc: 0.4453 - Training MIoU: 0.1436
+Epoch[69/100] - Validation Loss: 0.7823 - Validation Acc: 0.8053 - Validation MIoU: 0.1524
+Weights Saved!
+
+Epoch[70/100] - Training Loss: 1.7659 - Training Acc: 0.4368 - Training MIoU: 0.2301
+Epoch[70/100] - Validation Loss: 0.7943 - Validation Acc: 0.8032 - Validation MIoU: 0.1558
+Epoch[71/100] - Training Loss: 1.7374 - Training Acc: 0.4581 - Training MIoU: 0.0625
+Epoch[71/100] - Validation Loss: 0.7906 - Validation Acc: 0.8030 - Validation MIoU: 0.1640
+Epoch[72/100] - Training Loss: 1.7172 - Training Acc: 0.4521 - Training MIoU: 0.2435
+Epoch[72/100] - Validation Loss: 0.7817 - Validation Acc: 0.8052 - Validation MIoU: 0.1548
+Epoch[73/100] - Training Loss: 1.7062 - Training Acc: 0.4668 - Training MIoU: 0.0992
+Epoch[73/100] - Validation Loss: 0.8073 - Validation Acc: 0.7949 - Validation MIoU: 0.1601
+Epoch[74/100] - Training Loss: 1.7673 - Training Acc: 0.4388 - Training MIoU: 0.1300
+Epoch[74/100] - Validation Loss: 0.7991 - Validation Acc: 0.8018 - Validation MIoU: 0.1613
+Epoch[75/100] - Training Loss: 1.8079 - Training Acc: 0.4378 - Training MIoU: 0.0012
+Epoch[75/100] - Validation Loss: 0.7946 - Validation Acc: 0.8003 - Validation MIoU: 0.1581
+Epoch[76/100] - Training Loss: 1.7568 - Training Acc: 0.4542 - Training MIoU: 0.0249
+Epoch[76/100] - Validation Loss: 0.8056 - Validation Acc: 0.8004 - Validation MIoU: 0.1643
+Epoch[77/100] - Training Loss: 1.7417 - Training Acc: 0.4517 - Training MIoU: 0.0582
+Epoch[77/100] - Validation Loss: 0.7721 - Validation Acc: 0.8080 - Validation MIoU: 0.1628
+Weights Saved!
+
+Epoch[78/100] - Training Loss: 1.7199 - Training Acc: 0.4609 - Training MIoU: 0.0546
+Epoch[78/100] - Validation Loss: 0.7686 - Validation Acc: 0.8082 - Validation MIoU: 0.1647
+Weights Saved!
+
+Epoch[79/100] - Training Loss: 1.6828 - Training Acc: 0.4593 - Training MIoU: 0.1811
+Epoch[79/100] - Validation Loss: 0.7569 - Validation Acc: 0.8089 - Validation MIoU: 0.1643
+Weights Saved!
+
+Epoch[80/100] - Training Loss: 1.7059 - Training Acc: 0.4626 - Training MIoU: 0.0858
+Epoch[80/100] - Validation Loss: 0.7584 - Validation Acc: 0.8084 - Validation MIoU: 0.1659
+Epoch[81/100] - Training Loss: 1.7018 - Training Acc: 0.4568 - Training MIoU: 0.1706
+Epoch[81/100] - Validation Loss: 0.7698 - Validation Acc: 0.8097 - Validation MIoU: 0.1617
+Epoch[82/100] - Training Loss: 1.7229 - Training Acc: 0.4546 - Training MIoU: 0.1413
+Epoch[82/100] - Validation Loss: 0.7580 - Validation Acc: 0.8088 - Validation MIoU: 0.1647
+Epoch[83/100] - Training Loss: 1.7169 - Training Acc: 0.4526 - Training MIoU: 0.1196
+Epoch[83/100] - Validation Loss: 0.7633 - Validation Acc: 0.8086 - Validation MIoU: 0.1654
+Epoch[84/100] - Training Loss: 1.6666 - Training Acc: 0.4702 - Training MIoU: 0.1291
+Epoch[84/100] - Validation Loss: 0.7537 - Validation Acc: 0.8089 - Validation MIoU: 0.1668
+Epoch[85/100] - Training Loss: 1.6974 - Training Acc: 0.4560 - Training MIoU: 0.1804
+Epoch[85/100] - Validation Loss: 0.7555 - Validation Acc: 0.8098 - Validation MIoU: 0.1681
+Weights Saved!
+
+Epoch[86/100] - Training Loss: 1.6358 - Training Acc: 0.4737 - Training MIoU: 0.2672
+Epoch[86/100] - Validation Loss: 0.7601 - Validation Acc: 0.8096 - Validation MIoU: 0.1659
+Epoch[87/100] - Training Loss: 1.7163 - Training Acc: 0.4528 - Training MIoU: 0.1576
+Epoch[87/100] - Validation Loss: 0.7658 - Validation Acc: 0.8076 - Validation MIoU: 0.1686
+Epoch[88/100] - Training Loss: 1.7068 - Training Acc: 0.4524 - Training MIoU: 0.1303
+Epoch[88/100] - Validation Loss: 0.7466 - Validation Acc: 0.8121 - Validation MIoU: 0.1677
+Weights Saved!
+
+Epoch[89/100] - Training Loss: 1.6787 - Training Acc: 0.4641 - Training MIoU: 0.1382
+Epoch[89/100] - Validation Loss: 0.7458 - Validation Acc: 0.8096 - Validation MIoU: 0.1641
+Epoch[90/100] - Training Loss: 1.7212 - Training Acc: 0.4497 - Training MIoU: 0.2394
+Epoch[90/100] - Validation Loss: 0.7796 - Validation Acc: 0.8038 - Validation MIoU: 0.1685
+Epoch[91/100] - Training Loss: 1.7524 - Training Acc: 0.4450 - Training MIoU: 0.1021
+Epoch[91/100] - Validation Loss: 0.7458 - Validation Acc: 0.8109 - Validation MIoU: 0.1719
+Epoch[92/100] - Training Loss: 1.7339 - Training Acc: 0.4519 - Training MIoU: 0.0838
+Epoch[92/100] - Validation Loss: 0.7480 - Validation Acc: 0.8124 - Validation MIoU: 0.1622
+Epoch[93/100] - Training Loss: 1.7498 - Training Acc: 0.4388 - Training MIoU: 0.1531
+Epoch[93/100] - Validation Loss: 0.7522 - Validation Acc: 0.8099 - Validation MIoU: 0.1721
+Epoch[94/100] - Training Loss: 1.7284 - Training Acc: 0.4579 - Training MIoU: 0.1565
+Epoch[94/100] - Validation Loss: 0.7517 - Validation Acc: 0.8077 - Validation MIoU: 0.1696
+Epoch[95/100] - Training Loss: 1.6933 - Training Acc: 0.4635 - Training MIoU: 0.0959
+Epoch[95/100] - Validation Loss: 0.7662 - Validation Acc: 0.8063 - Validation MIoU: 0.1628
+Epoch[96/100] - Training Loss: 1.7001 - Training Acc: 0.4522 - Training MIoU: 0.1346
+Epoch[96/100] - Validation Loss: 0.7497 - Validation Acc: 0.8099 - Validation MIoU: 0.1620
+Epoch[97/100] - Training Loss: 1.7453 - Training Acc: 0.4438 - Training MIoU: 0.0726
+Epoch[97/100] - Validation Loss: 0.7553 - Validation Acc: 0.8081 - Validation MIoU: 0.1614
+Epoch[98/100] - Training Loss: 1.7913 - Training Acc: 0.4292 - Training MIoU: 0.0526
+Epoch[98/100] - Validation Loss: 0.7442 - Validation Acc: 0.8111 - Validation MIoU: 0.1623
+Epoch[99/100] - Training Loss: 1.6981 - Training Acc: 0.4582 - Training MIoU: 0.1070
+Epoch[99/100] - Validation Loss: 0.7452 - Validation Acc: 0.8112 - Validation MIoU: 0.1612
+Epoch[100/100] - Training Loss: 1.6905 - Training Acc: 0.4598 - Training MIoU: 0.0889
+Epoch[100/100] - Validation Loss: 0.7499 - Validation Acc: 0.8096 - Validation MIoU: 0.1710
